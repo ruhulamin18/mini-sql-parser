@@ -1,0 +1,25 @@
+# Compiled executables
+*.exe
+*.out
+
+# Object files
+*.o
+*.obj
+
+# Flex generated files
+lex.yy.c
+
+# Bison generated files
+*.tab.c
+*.tab.h
+*.output
+
+# Temporary files
+*.log
+*.tmp
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db

@@ -1,0 +1,56 @@
+Valid SQL:
+
+SELECT * FROM students;
+
+SELECT name, age FROM students;
+
+SELECT name FROM students WHERE age >= 18;
+
+SELECT name, age FROM students WHERE age >= 18 AND marks > 50;
+
+SELECT name FROM students WHERE grade = A OR marks > 80;
+
+SELECT * FROM students WHERE (age >= 18 OR marks > 50) AND grade = A;
+
+SELECT id FROM teachers WHERE salary >= 30000;
+
+SELECT name FROM students WHERE grade = A;
+
+
+Invalid SQL:
+
+select * from students;
+-- ❌ lowercase keyword (SELECT must be uppercase)
+
+SELECT FROM students;
+-- ❌ SELECT এর পরে column নাই
+
+SELECT name age FROM students;
+-- ❌ column এর মাঝে comma নাই
+
+SELECT name, age students;
+-- ❌ FROM keyword নাই
+
+SELECT name FROM;
+-- ❌ table name নাই
+
+SELECT * FROM students
+-- ❌ semicolon (;) নাই
+
+SELECT * FROM students WHERE;
+-- ❌ WHERE এর পরে condition নাই
+
+SELECT * FROM students WHERE age >=;
+-- ❌ comparison এর ডান পাশে value নাই
+
+SELECT * FROM students WHERE age >= 18 >= 10;
+-- ❌ comparison chaining allowed না
+
+SELECT * FROM students WHERE age BETWEEN 10 AND 20;
+-- ❌ BETWEEN supported না
+
+SELECT * FROM students WHERE name = 'A';
+-- ❌ string literal ('A') supported না
+
+SELECT name FROM students WHERE (age >= 18;
+-- ❌ closing parenthesis নাই
